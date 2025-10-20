@@ -1,0 +1,299 @@
+@import url(https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+/*
+БЛОК ПРОЕКТОВ
+*/
+.projects {
+    background: #000;
+}
+
+/*.projects-slider {
+    display: flex;
+    gap: 50px;
+}
+
+.projects-slider__right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.projects-slider__left {
+    width: 442px;
+    max-width: 45%;
+}*/
+
+.projects-nav__item {
+    margin-right: 60.5px;
+}
+
+.header-navigation__item a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}
+
+.projects-nav__item a {
+    /* Rostov-on-Don Patriotic */
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+
+.header-navigation__item a:hover,
+.projects-nav__item a:hover,
+.style__left_item a:hover {
+    color: #E3B873;
+}
+
+.hero {
+    background-image: url('../images/hero.png');
+    background-size: cover;
+    padding: 194px 0 208px;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(0, 0, 0, .7)
+}
+
+.hero-container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero__main {
+    padding: 0 42px;
+}
+
+.tittle {
+    /* Turnkey Repair in the city of Rostov-on-Don */
+    margin: 0;
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-size: 40px;
+    line-height: 53px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-bottom: 19px;
+    width: 676px;
+    max-width: 100%;
+}
+
+.tittle-content {
+    /* City: */
+    margin: 0;
+    margin-top: 42px;
+    display: flex;
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #E3B873;
+}
+
+.apartament-tittle-text {
+    padding: 0px calc(324.45px - 74.03px);
+    /*padding: 0px 324.45px;*/
+}
+
+.cost-tittle-text {
+    padding: 0px calc(324.45px - 188.75px);
+    /* padding: 0px 324.45px;*/
+}
+
+.yellow {
+    /*Rostov-on-Don*/
+    color: #E3B873;
+}
+
+.text-content {
+    margin-bottom: 30px;
+    display: flex;
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 36px;
+    color: #FFFFFF;
+    width: 504px;
+    max-width: 100%;
+}
+
+.projects-text-content {
+    /* Only a small part of the work performed by our company*/
+    display: flex;
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-size: 14px;
+    line-height: 27px;
+    color: #FFFFFF;
+}
+
+.apartament-text-content {
+    padding: 0px calc(324.45px - 184.12px);
+}
+
+.request-text-content {
+    padding: 0px calc(324.45px - 121.62px);
+}
+
+.projects {
+    padding: 107px 0 240px;
+}
+
+.projects-main {
+    display: flex;
+    flex-direction: column;
+    padding: 0 42px;
+}
+
+.projects-nav {
+    margin-left: auto;
+    display: inline-block;
+    padding: 0 calc(42px + 56px);
+    margin-bottom: 45px;
+}
+
+.projects-nav__list {
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.projects-nav__item:last-child {
+    margin-right: 0;
+}
+
+
+.projects-nav__link {
+    text-decoration: none;
+    position: relative;
+}
+
+.projects-nav__link.active,
+.style__left_link.active {
+    color: #E3B873;
+    position: relative;
+}
+
+.projects-nav__link.active::after,
+.style__left_link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    width: 100%;
+    height: 1px;
+    background: #E3B873;
+}
+
+.projects-tittle {
+    /* Completed projects */
+
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 37px;
+    letter-spacing: -0.07em;
+    text-transform: uppercase;
+    color: #E3B873;
+    margin-bottom: 34px;
+
+}
+
+.projects-text-content {
+
+    /* Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families */
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 27px;
+    color: #FFFFFF;
+    margin-bottom: 42px;
+}
+
+
+.projects-mobile__slider {
+    display: none;
+}
+
+.projects-mobile__sign {
+    display: none;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px 29px;
+}
+
+.projects-grid__card__title {
+    /*city*/
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #E3B873;
+}
+
+.projects-grid__card__text {
+    /*Rostov-on-Don
+LCD admiral*/
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+
+.projects-bottom__left {
+    margin-top: 80px;
+}
+
+
+.projects-bottom {
+    /* padding: 90.72px 623.45px; */
+    width: 196px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    margin: 90px auto 0;
+}
+
+.control-tittle {
+    /* online control */
+    display: flex;
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.bottom-pic-camera {
+    /* pic camera */
+    list-style: none;
+    display: flex;
+}

@@ -1,0 +1,106 @@
+@import url(https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+/*
+/*
+БЛОК дизайна
+*/
+
+.redecorating-text__item p,
+.overhaul-text__item p,
+.designer-text__item p {
+    display: inline-block;
+}
+
+.design {
+    background-color: white;
+    position: relative;
+    padding-bottom: 124px;
+
+}
+
+.design_card_container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.design-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.design-card img {
+    width: 100%;
+}
+
+.design-card__text {
+    width: 330px;
+    height: 286px;
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 27px;
+    color: #959595;
+    background: #FFF;
+    /* border: 1px solid #000; */
+    margin-top: calc(294px - 421px);
+    display: flex;
+    flex-direction: column;
+    padding: 25px 29px 54px 34px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.03);
+}
+
+.design-card__list {
+    padding: 0 14px;
+}
+
+
+.design-card__title {
+    /* Overhaul */
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    color: #363636;
+    padding-bottom: 13px;
+}
+
+
+
+.design-card__button {
+
+    padding: 17px 22px;
+    background: #E3B873;
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    position: absolute;
+    left: 0;
+    bottom: -28px;
+    box-shadow: 5px 5px 10px rgba(227, 184, 115, 0.3);
+    border: none;
+}
+
+.design-card__text {
+    position: relative;
+}
+
+.design-card__price {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}

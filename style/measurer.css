@@ -1,0 +1,227 @@
+@import url(https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+/*
+/*--------------------------------------------------------------------------------------------------------------------------------*/
+/*БЛОК measurer*/
+.measurer {
+    background-color: white;
+    padding-bottom: 300px;
+    background-image: url('../images/street.jpg');
+    background-repeat: no-repeat;
+}
+
+.measurer__container {
+    display: flex;
+    gap: 210px;
+}
+
+.measurer-context {
+    display: flex;
+}
+
+.measurer__left {
+    padding: 12px 0 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.measurer__left_back {
+    width: 702px;
+    max-width: 1006;
+}
+
+
+.measurer__item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.measurer__item__number {
+    color: #FFFFFF;
+    background: #E3B873;
+    border: 8px solid #FFF;
+    border-radius: 50%;
+    width: 50px;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-family: "Yeseva One";
+    box-shadow: 0px 5px 15px rgba(227, 184, 115, 0.15);
+    flex-shrink: 0;
+}
+
+
+.measurer__right {
+    background: #131313;
+    padding: 28px 49px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.request-measurer-text {
+    color: #FFF;
+    width: 297px;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+}
+
+.measurer-grid_right {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding-left: 49px;
+}
+
+.input-submit-measurer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: none;
+    gap: 33px 50px;
+    flex-wrap: wrap;
+    padding: 39px 49px 27px 49px;
+}
+
+.input_field-measurer span {
+    /* Email */
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 21px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.input_field-measurer {
+    /* What is your name: */
+    display: flex;
+    flex-direction: column;
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 23px;
+    color: #FFFFFF80;
+    width: 408px;
+    max-width: 100%;
+    gap: 7px;
+}
+
+.input_field-measurer input {
+    background: none;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    color: #FFFFFF;
+    border-bottom: 1px solid #FFFFFF26;
+    line-height: 164%;
+    font-size: 14px;
+    padding: 6px;
+}
+
+.input_field-measurer input::placeholder {
+    color: #FFFFFF
+}
+
+.measurer__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    margin-bottom: 16px;
+}
+
+.measurer-button {
+    padding-left: 244px;
+    padding-top: 39px;
+}
+
+
+.checkbox-measurer {
+    /* I agree to the processing of personal data*/
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 163.68%;
+    color: #FFFFFF;
+    margin-bottom: 39px;
+    display: flex;
+    width: 285px;
+    max-width: 100%;
+    gap: 8px;
+}
+
+.checkbox-measurer input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    /* visibility: hidden; */
+    display: none;
+}
+
+.checkbox-measurer input+span {
+    border-radius: 1px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #E3B873;
+    background-color: transparent; 
+}
+
+.checkbox-measurer input:checked + span::before {
+    content: '\2713\0020';  /*Символ галочки Unicode */
+    /*transform: rotate(45deg);*/
+    color: white;       /* Белый цвет галочки */
+    font-size: 14px;    /* Размер символа */
+    position: relative; /* Положение относительно родителя */
+}
+
+.checkbox-measurer input:checked+span {
+    background: #E3B873;
+}
+
+.input_button-measurer {
+    align-self: flex-end;
+}
+
+.measurer-bottom {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    gap: 25px;
+    top: calc(100% + 40px);
+}
+
+.measurer-bottom-picture {
+    background: #E3B873;
+    border-radius: 50%;
+    width: 72px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.measurer-bottom-text {
+    /* Help save 10 - 20% of the cost of materials */
+    font-family: 'Nunito Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: #E3B873;
+    text-shadow: 0px 3px 10px rgba(227, 184, 115, 0.15);
+}
+
